@@ -1,0 +1,20 @@
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.exe.config
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.exe
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.pdb
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.AssemblyReference.cache
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.View.resources
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.Properties.Resources.resources
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.GenerateResource.cache
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.CoreCompileInputs.cache
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.exe
+H:\Software Toeller\Visual Studio\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.pdb
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.exe.config
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.exe
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\bin\Debug\OMG_Derici.pdb
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.AssemblyReference.cache
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.View.resources
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.Properties.Resources.resources
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.GenerateResource.cache
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.csproj.CoreCompileInputs.cache
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.exe
+C:\Users\toel\Downloads\OMG_Derici\OMG_Derici\OMG_Derici\OMG_Derici\obj\Debug\OMG_Derici.pdb
